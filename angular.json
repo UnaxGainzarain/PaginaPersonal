@@ -31,7 +31,9 @@
             ],
             "styles": [
               "src/styles.scss"
-            ]
+            ],
+             "scripts": ["node_modules/bootstrap/dist/js/bootstrap.bundle.min.js" ]
+
           },
           "configurations": {
             "production": {
@@ -89,10 +91,15 @@
             ],
             "styles": [
               "src/styles.scss"
-            ]
+            ],
+             "scripts": ["node_modules/bootstrap/dist/js/bootstrap.bundle.min.js" ]
+
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "e5ec49c4-8d5d-428a-a18f-10dcbb5e3800"
   }
 }

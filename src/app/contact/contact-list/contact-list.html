@@ -1,0 +1,7 @@
+<h3>Lista de contactos</h3>
+<ul>
+  <li *ngFor="let contacto of contactos">
+    <p><strong>Email:</strong> {{ contacto.email }}</p>
+    <p><strong>Mensaje:</strong> {{ contacto.message }}</p>
+  </li>
+</ul>
